@@ -1,0 +1,32 @@
+1. Features
+- Register and manage college laboratories.
+- Add and update laboratory equipment.
+- Track equipment quantities and working conditions.
+- Assign equipment to specific laboratories.
+- Register students and faculty members.
+- Record laboratory usage sessions.
+- Report damaged or faulty equipment.
+- Track maintenance requests and resolution.
+- View available and damaged equipment.
+- Generate laboratory usage reports.
+- Export equipment and maintenance records to CSV.
+
+2. Folder structure
+Laboratory_Management/
+│
+├── data/
+│   ├── laboratories.json
+│   ├── equipment.json
+│   ├── users.json
+│   ├── sessions.json
+│   └── maintenance.json
+│
+├── exports/
+│   └── .gitkeep
+│
+├── storage.py
+├── laboratory_manager.py
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
